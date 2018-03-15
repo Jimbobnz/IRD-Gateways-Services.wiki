@@ -6,12 +6,12 @@ Service/EmploymenEmploymentCreate.cls
 |EmploymentCreate| Identifier as character , IdentifierValueType as character, AccountType as character |
 | EmploymentCreate | SOAPXMLMessage as longchar |
 
-|PUBLIC PROPERTY |READ ONLY |DataType| |
-|EmployeeIRD| |integer|
-|NameTitle| |character|
-|NameFirst| |character|
-|NameSurname| |character|
-|NameMiddle| |character|
-|EmployeeNameOnEILine| |character|
+|PUBLIC PROPERTY |READ ONLY |DataType| Notes:|
+|EmployeeIRD| |integer||
+|NameTitle| |character||
+|NameFirst| |character||
+|NameSurname| |character||
+|NameMiddle| |character||
+|EmployeeNameOnEILine| |character||
 |TaxCodes| |character| Multiple tax codes comer sperated.| 
 
